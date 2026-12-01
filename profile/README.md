@@ -31,4 +31,4 @@ Dial Network is in private development. More will be public here as it ships.
 
 ## Get in touch
 
-Open an issue on any public repo, or watch this org for releases.
+Email [Dial@Dial.work](mailto:Dial@Dial.work), or watch this org for releases.
